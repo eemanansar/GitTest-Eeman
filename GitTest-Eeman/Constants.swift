@@ -12,5 +12,5 @@ struct Constants {
     static let theme = "Light"
     static let language = "English"
     static let maxUsers = 10
-    static let welcome = "Hello"
+    static let welcome = "Welcome to GitTest"
 }
